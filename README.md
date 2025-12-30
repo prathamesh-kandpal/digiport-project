@@ -10,6 +10,14 @@ This project can be broken down into 3 components:
 2) The Video Merging  
 3) The Streaming Infrastructure  
 
+The breakdown of project responsibilities is as follows:
+- Prathamesh Kandpal (plk7197@nyu.edu)
+  - The Admin Portal
+- Ruslan Manoharan (rm7183@nyu.edu)
+  - The Video Merging and Streaming Infrastructure
+- Yiwei Zhou (yz10613@nyu.edu)
+  - Project Report    
+
 Below you will find detailed explanations of the available artifacts and how to set them up so further work can be done.
 
 ---
@@ -482,6 +490,7 @@ The merging logic used relied on a basic difference in pixel intensity calculati
 
 ### Identifying what an "Event" is and Connecting the Portal to the Streams
 DigiPort aims to create telepresence events. We know these events will require merging loging, streaming logic, and an interface for managing the events. However these are just the starting blocks, and more work needs to be done on figuring out what needs to be put together to create some sort of "Event." We personally imagine an event being like a scheduled Zoom meeting that users can join into. One possible avenue for further work could be setting up  script in the merging code which updates a database with the link to a merged video stream, which can then be accessed by the admin portal code so that a newly created event is linked to a video stream. Take time to identify what other components are needed and work from there.
+
 
 
 
