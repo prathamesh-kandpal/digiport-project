@@ -1,4 +1,4 @@
-# metacompfall2025
+# digiport-project
 
 This repository contains the code for the NYU Courant CSCI-GA 3812 Fall 2025 MetaComp DigiPort project.
 
@@ -479,6 +479,7 @@ We had one single VM handle both the simulated video streaming AND the merging s
 
 ### Merging Logic
 The merging logic used relied on a basic difference in pixel intensity calculation. This was done just to get a basic understanding on merging videos and also to have a more lightweight service running on the VM. If possible, it would be better to explore other merging methods such as training a light model to handle the merging. Decide on a balance between accurate merging handling and streaming latency.
+
 
 
 
