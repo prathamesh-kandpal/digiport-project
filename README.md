@@ -480,8 +480,9 @@ We had one single VM handle both the simulated video streaming AND the merging s
 ### Merging Logic
 The merging logic used relied on a basic difference in pixel intensity calculation. This was done just to get a basic understanding on merging videos and also to have a more lightweight service running on the VM. If possible, it would be better to explore other merging methods such as training a light model to handle the merging. Decide on a balance between accurate merging handling and streaming latency.
 
-### Identifying hat an "Event" is
+### Identifying what an "Event" is and Connecting the Portal to the Streams
 DigiPort aims to create telepresence events. We know these events will require merging loging, streaming logic, and an interface for managing the events. However these are just the starting blocks, and more work needs to be done on figuring out what needs to be put together to create some sort of "Event." We personally imagine an event being like a scheduled Zoom meeting that users can join into. One possible avenue for further work could be setting up  script in the merging code which updates a database with the link to a merged video stream, which can then be accessed by the admin portal code so that a newly created event is linked to a video stream. Take time to identify what other components are needed and work from there.
+
 
 
 
