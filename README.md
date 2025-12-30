@@ -425,7 +425,7 @@ Create a Linux VM with roughly the following specs:
 ### 2) Clone the Repository on the VM
 
 
-- ```git clone https://github.com/Ru23-GitHub/metacompfall2025.git```
+- ```git clone https://github.com/prathamesh-kandpal/digiport-project.git```
 - ```cd metacompfall2025```
 
 ### 3) Install Python Dependencies
@@ -490,6 +490,7 @@ The merging logic used relied on a basic difference in pixel intensity calculati
 
 ### Identifying what an "Event" is and Connecting the Portal to the Streams
 DigiPort aims to create telepresence events. We know these events will require merging loging, streaming logic, and an interface for managing the events. However these are just the starting blocks, and more work needs to be done on figuring out what needs to be put together to create some sort of "Event." We personally imagine an event being like a scheduled Zoom meeting that users can join into. One possible avenue for further work could be setting up  script in the merging code which updates a database with the link to a merged video stream, which can then be accessed by the admin portal code so that a newly created event is linked to a video stream. Take time to identify what other components are needed and work from there.
+
 
 
 
